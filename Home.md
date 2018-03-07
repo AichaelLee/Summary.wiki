@@ -1,0 +1,13 @@
+数组与int型相乘
+1.计算每一位的结果
+2.进位和留位
+```java
+//732*16
+int[] ints = new int[6]
+ints[ints.length-1]=2
+ints[ints.length-2]=3
+ints[ints.length-3]=7
+
+
+
+```
