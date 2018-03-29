@@ -8,7 +8,8 @@ ints[ints.length-1]=2
 ints[ints.length-2]=3
 ints[ints.length-3]=7
 
-
+vue资源精选，感觉还不错：
+http://vue.awesometiny.com/
 
 ```
 
