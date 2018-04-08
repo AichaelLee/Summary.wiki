@@ -9,4 +9,7 @@ pg_dump -U postgres -t m_function_role  mabuchi_db_dev >cqqqaaaao.sql
 C:\Program Files\PostgreSQL\9.6\bin>
 
 
+select * from pg_stat_activity;
+
+
 http://www.ruanyifeng.com/blog/2013/12/getting_started_with_postgresql.html
