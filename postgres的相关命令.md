@@ -10,6 +10,15 @@ C:\Program Files\PostgreSQL\9.6\bin>
 
 
 select * from pg_stat_activity;
+```  
+CREATE SEQUENCE user_id_seq
+START WITH 1
+INCREMENT BY 1
+NO MINVALUE
+NO MAXVALUE
+CACHE 1;
+alter table m_user alter column user_id set default nextval('user_id_seq');
+```
 
 
 http://www.ruanyifeng.com/blog/2013/12/getting_started_with_postgresql.html
