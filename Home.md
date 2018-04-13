@@ -11,6 +11,13 @@ ints[ints.length-3]=7
 vue资源精选，感觉还不错：
 http://vue.awesometiny.com/
 
+中文变量名：
+https://stackoverflow.com/questions/29453894/using-unicode-as-java-variables
+http://www.iteye.com/problems/64946
+https://stackoverflow.com/questions/21526799/using-utf-8-characters-in-java-variable-names
+https://stackoverflow.com/questions/4067628/how-to-use-chinese-and-japanese-character-as-string-in-java
+http://xahlee.info/java-a-day/unicode_in_java.html
+
 ```
 quasar-framework frontend UI library
 http://quasar-framework.org/quasar-play/apple/index.html#/showcase/buttons/btn-group
