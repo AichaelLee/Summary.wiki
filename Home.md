@@ -8,6 +8,11 @@ ints[ints.length-1]=2
 ints[ints.length-2]=3
 ints[ints.length-3]=7
 
+```java
+		Map<Integer, List<SqlDboGoodsCategory>> groupBy = resultList.stream()
+				.collect(Collectors.groupingBy(SqlDboGoodsCategory::getDeletedFlg));
+```
+
 vue资源精选，感觉还不错：
 http://vue.awesometiny.com/
 
