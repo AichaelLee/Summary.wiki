@@ -16,6 +16,12 @@ ints[ints.length-3]=7
 vue资源精选，感觉还不错：
 http://vue.awesometiny.com/
 
+
+
+https://blog.csdn.net/u013066244/article/details/52450142
+
+https://zhidao.baidu.com/question/876258859487076852.html
+
 中文变量名：
 https://stackoverflow.com/questions/29453894/using-unicode-as-java-variables
 http://www.iteye.com/problems/64946
