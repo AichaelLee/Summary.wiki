@@ -35,5 +35,5 @@ http://quasar-framework.org/quasar-play/apple/index.html#/showcase/buttons/btn-g
 https://stackoverflow.com/questions/24122586/how-to-represent-the-spring-security-custom-filter-using-java-configuration
 http://www.postgres.cn/docs/9.6/transaction-iso.html
 
-
+find . -type f   -exec  sed -i 's/\xEF\xBB\xBF//' {} \;
 https://yq.aliyun.com/ziliao/29338
