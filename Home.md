@@ -7,7 +7,7 @@ int[] ints = new int[6]
 ints[ints.length-1]=2
 ints[ints.length-2]=3
 ints[ints.length-3]=7
-
+ALTER USER postgres SET search_path TO portal;
 ```java
 		Map<Integer, List<SqlDboGoodsCategory>> groupBy = resultList.stream()
 				.collect(Collectors.groupingBy(SqlDboGoodsCategory::getDeletedFlg));
