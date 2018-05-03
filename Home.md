@@ -11,8 +11,16 @@ ALTER USER postgres SET search_path TO portal;
 ```java
 		Map<Integer, List<SqlDboGoodsCategory>> groupBy = resultList.stream()
 				.collect(Collectors.groupingBy(SqlDboGoodsCategory::getDeletedFlg));
-```
+```sql
+SELECT
+		right('00000'+cast(得意先CD as varchar),8)
+		得意先CD
+		FROM dbo.M_OrderItem T1
+ 
+select lpad(商品コード,9,'0') from 基礎シートマスタ 
 
+select 商品コード from 基礎シートマスタ 
+```
 vue资源精选，感觉还不错：
 http://vue.awesometiny.com/
 
