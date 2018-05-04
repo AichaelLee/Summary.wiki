@@ -17,7 +17,10 @@ FROM table name T1
  
 select lpad(phrasename,9,'0') from tablename 
 ```
-
+```
+UPDATE table 
+SET column = REPLACE(column,'\r\n', chr(10))
+```
 select * from pg_stat_activity;
 ```  
 CREATE SEQUENCE user_id_seq
