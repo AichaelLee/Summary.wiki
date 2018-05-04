@@ -7,7 +7,16 @@ pg_dump -U postgres -t m_code  mydb2  >cqqqo.sql
 pg_dump -U postgres -t m_function_role  mabuchi_db_dev >cqqqaaaao.sql
 
 C:\Program Files\PostgreSQL\9.6\bin>
-
+```sql
+```sql
+位数补足
+SELECT
+right('00000'+cast(phrasename as varchar),8)
+得意先CD
+FROM table name T1
+ 
+select lpad(phrasename,9,'0') from tablename 
+```
 
 select * from pg_stat_activity;
 ```  
