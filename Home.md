@@ -1,4 +1,4 @@
-[binarySearch & comparator)](/binarySearch & comparator))
+[binarySearch & comparator](https://github.com/AichaelLee/Summary/wiki/binarySearch-&-comparator)
 数组与int型相乘
 1.计算每一位的结果
 2.进位和留位
