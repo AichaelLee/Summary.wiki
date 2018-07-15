@@ -12,7 +12,10 @@ ALTER USER postgres SET search_path TO portal;
 ```java
 		Map<Integer, List<SqlDboGoodsCategory>> groupBy = resultList.stream()
 				.collect(Collectors.groupingBy(SqlDboGoodsCategory::getDeletedFlg));
+## 学习spring boot的文档
+[gitbook](https://doc.yonyoucloud.com/doc/Spring-Boot-Reference-Guide/I.%20Spring%20Boot%20Documentation/1.%20About%20the%20documentation.html)
 
+[史上最佳](https://docs.spring.io/spring-boot/docs/current/reference/)
 vue资源精选，感觉还不错：
 http://vue.awesometiny.com/
 
