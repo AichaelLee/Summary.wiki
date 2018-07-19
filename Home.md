@@ -1,3 +1,4 @@
+https://git-scm.com/book/zh/v1/Git-%E5%B7%A5%E5%85%B7-%E9%87%8D%E5%86%99%E5%8E%86%E5%8F%B2
 [binarySearch & comparator](https://github.com/AichaelLee/Summary/wiki/binarySearch-&-comparator)
 数组与int型相乘
 1.计算每一位的结果
