@@ -1,3 +1,4 @@
+```java
 package net.cnki.common.validator;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
@@ -165,3 +166,4 @@ public class TestSmsCodeSender {
 
 
 }
+```
